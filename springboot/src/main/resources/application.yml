@@ -1,0 +1,27 @@
+server:
+  port: 9999
+  tomcat:
+    max-connections: 30000
+
+spring:
+  output:
+    ansi:
+      enabled: ALWAYS
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/bli_mall?useSSL=false&useUnicode=true&characterEncoding=UTF-8&serverTimezone=GMT%2b8&allowPublicKeyRetrieval=true
+    username: root
+    password: 123456
+  servlet:
+    multipart:
+      max-file-size: 200MB
+      max-request-size: 200MB
+  ai:
+    openai:
+      api-key: sk-614c88c7a6da441093403b62978358b9
+      base-url: https://api.deepseek.com
+      chat:
+        options:
+          model: deepseek-chat
+
+ip: localhost

@@ -1,0 +1,14 @@
+前端的一些设置还没有改过来，所以在window下运行或者使用idea运行的时候
+图片会加载失败，到时候会修，现在弄不了。（注意这个版本只适合windows本地运行，
+比如用idea或者vscode，数据库用的是mysql8.0系列版本，越高越好）
+如何启动，idea里面点击绿色启动键就可以运行后端（注意java版本是17及以上，maven版本为3.9.12），
+或者是运行shop-windows\springboot\src\main\java\com\example\springboot\SpringbootApplication
+前端则是在vue文件夹下运行npm install命令和npm run serve命令就可以了
+（node版本是v22.16.0，npm版本是10.9.2），
+数据库则是使用sql文件夹下的bli_mall.sql文件直接导入就行，注意数据库名是不是bli_mall,不是请更改
+如果想要更改数据库名和密码，用户固定是root，一般不改，要改也行（根据实际来）
+请记得去shop-windows\springboot\src\main\resources\application.yml文件更改
+    url: jdbc:mysql://localhost:3306/bli_mall?useSSL=false&useUnicode=true&characterEncoding=UTF-8&serverTimezone=GMT%2b8&allowPublicKeyRetrieval=true
+    username: root
+    password: 123456
+（username 数据库用户，password 密码，localhost:3306/bli_mall 数据库名）
